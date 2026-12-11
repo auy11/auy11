@@ -60,12 +60,9 @@ Mobile product catalog app built with Flutter as part of a 5-day training progra
 
 `Flutter` `Dart`
 
-## GitHub Activity
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=auy11&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" height="150" alt="GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=auy11&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" height="150" alt="Top languages">
-</div>
+
+
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/auy11/auy11/main/assets/footer.svg" width="100%" alt="">
