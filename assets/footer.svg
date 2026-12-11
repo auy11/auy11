@@ -1,0 +1,15 @@
+<svg width="800" height="100" viewBox="0 0 800 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#24243e"/>
+      <stop offset="50%" stop-color="#302b63"/>
+      <stop offset="100%" stop-color="#0f0c29"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="100" fill="url(#footerGrad)" rx="16"/>
+
+  <text x="400" y="45" font-family="Segoe UI, system-ui, sans-serif" font-size="16" fill="#a8b2d1" text-anchor="middle">Let's connect and build something amazing together</text>
+
+  <text x="400" y="75" font-family="Segoe UI, system-ui, sans-serif" font-size="13" fill="#6b7394" text-anchor="middle">📍 Ankara / İzmir, Türkiye · 🎓 İzmir University of Economics · 💻 Software Developer</text>
+</svg>
