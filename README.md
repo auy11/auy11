@@ -1,69 +1,82 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/auy11/auy11/main/assets/header.svg" width="100%" alt="Ali Uğur Yalçın">
-</div>
 
-<div align="center">
+  <br>
 
-**Computer Engineering student · Software Development · AI & Automation**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ali-u%C4%9Fur-yal%C3%A7%C4%B1n-0951332a4)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:cemali0405@gmail.com)
-[![University Mail](https://img.shields.io/badge/University_Mail-1F6FEB?style=flat-square&logo=maildotru&logoColor=white)](mailto:ali.yalcin@std.izmirekonomi.edu.tr)
-
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ali-u%C4%9Fur-yal%C3%A7%C4%B1n-0951332a4)
+  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cemali0405@gmail.com)
+  [![University Mail](https://img.shields.io/badge/University_Mail-1F6FEB?style=for-the-badge&logo=icloud&logoColor=white)](mailto:ali.yalcin@std.izmirekonomi.edu.tr)
 </div>
 
 ---
 
 ## About
 
-I'm a Computer Engineering student at **İzmir University of Economics** (expected graduation: 2027), pursuing a minor in Business Administration. I build software at the intersection of AI, automation and data, and I'm particularly interested in how LLM-based systems can be made practical and privacy-conscious.
+I’m a Computer Engineering student at **İzmir University of Economics** with a minor in Business Administration. I enjoy turning AI and data concepts into reliable, practical software.
 
-- Currently working on: LLM integration, AI pipelines, privacy engineering
-- Currently learning: Flutter and mobile development
-- Languages: Turkish, English, German
+My interests span **LLM integration, automation, privacy engineering, and cross-platform development**. I’m especially interested in building systems that are useful, maintainable, and secure by design.
+
+- **Currently working on:** LLM integrations and AI-driven workflows
+- **Currently learning:** Flutter and mobile application development
+- **Languages:** Turkish (native), English, German
+
+---
 
 ## Tech Stack
 
-| | |
-|:--|:--|
-| **Languages** | Java, Python, C, C++, Dart, JavaScript, SQL |
-| **Frameworks** | JavaFX, Flutter, HTML/CSS |
-| **AI / LLM** | OpenAI API, Speech-to-Text, PII Detection |
-| **Tools** | Git, Docker, Blender, VS Code |
+**Languages**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**Frameworks & Tools**
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![JavaFX](https://img.shields.io/badge/JavaFX-437291?style=for-the-badge&logo=oracle&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=vscode&logoColor=white)
+
+---
 
 ## Experience
 
-**AI Intern — Elaxai** · Konstanz, Germany · July 2026
-Privacy engineering, LLM workflows and automation pipelines.
+**AI Intern · Elaxai** — Konstanz, Germany · July 2026
+Worked on privacy engineering, LLM workflows, and automation pipelines.
 
-**Intern — Persona Software** · Feb – Mar 2026
-Delivered four projects: SQL, JavaScript web application, Blender 3D, and Flutter mobile app.
+**Intern · Persona Software** — February–March 2026
+Built projects across SQL, JavaScript, Blender 3D, and Flutter.
 
-**Lifeguard & Cashier — Work & Travel USA** · Summer 2025
-Customer service and responsibility in an international work environment.
+**Lifeguard & Cashier · Work & Travel USA** — Summer 2025
+Developed customer service skills and worked responsibly in an international environment.
+
+---
 
 ## Featured Projects
 
-### [Exam Scheduler System](https://github.com/auy11/SE302)
-Desktop application that automatically assigns exams to classrooms and time slots. Built as a team project for SE302 (Software Engineering).
-- Greedy, first-fit-decreasing scheduling algorithm with hard constraints (no student overlap, classroom capacity, max 2 exams per day, no back-to-back exams)
-- CSV import/export, PDF reports, student portal and drag-and-drop schedule editing
-- MVC architecture with Singleton and Observer patterns
+### [Exam Scheduler System](https://github.com/auy11/SE302) — Java · JavaFX · Maven
 
-`Java` `JavaFX` `Maven` `iText`
+A team-built desktop application that creates exam schedules under real-world constraints.
 
-### [Mini Katalog](https://github.com/auy11/mini_katalog)
-Mobile product catalog app built with Flutter as part of a 5-day training program.
-- Product search, category filtering and grid listing
-- Product detail pages and cart management (add, remove, update quantity)
-- Named routes with route arguments, JSON-based data modelling
+- Greedy, first-fit-decreasing scheduling algorithm
+- Enforces student conflicts, classroom capacity, daily limits, and back-to-back rules
+- Supports CSV data, PDF reports, and drag-and-drop editing
+- Uses MVC architecture with Singleton and Observer patterns
 
-`Flutter` `Dart`
+### [Mini Katalog](https://github.com/auy11/mini_katalog) — Flutter · Dart
 
+A mobile product catalog developed during a 5-day Flutter training program.
 
-
-
+- Search, category filtering, and responsive grid listings
+- Product details and cart state management
+- Named routes with arguments and JSON-based models
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/auy11/auy11/main/assets/footer.svg" width="100%" alt="">
+  <img src="https://raw.githubusercontent.com/auy11/auy11/main/assets/footer.svg" width="100%" alt="Software Development · AI and Automation · Data Science">
 </div>
